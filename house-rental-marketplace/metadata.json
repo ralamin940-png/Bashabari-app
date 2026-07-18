@@ -1,0 +1,6 @@
+{
+  "name": "House Rental Marketplace",
+  "description": "A high-fidelity house rental marketplace app like bikroy.com. Features role-based signup (Landlord/Tenant), property listing management with images and pricing, advanced filters by location and budget, and an interactive direct messaging system between tenants and landlords.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
